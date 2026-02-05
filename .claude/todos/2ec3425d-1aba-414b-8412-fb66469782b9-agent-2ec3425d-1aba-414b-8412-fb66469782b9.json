@@ -1,0 +1,32 @@
+[
+  {
+    "content": "Update design system with shift planner colors",
+    "status": "completed",
+    "activeForm": "Updating design system with shift planner colors"
+  },
+  {
+    "content": "Create shift planner components",
+    "status": "completed",
+    "activeForm": "Creating shift planner components"
+  },
+  {
+    "content": "Build main Dashboard page",
+    "status": "completed",
+    "activeForm": "Building main Dashboard page"
+  },
+  {
+    "content": "Create LivingApps backend for persistence",
+    "status": "completed",
+    "activeForm": "Creating LivingApps backend"
+  },
+  {
+    "content": "Wire up API and replace mock data",
+    "status": "completed",
+    "activeForm": "Wiring up API"
+  },
+  {
+    "content": "Test build and deploy",
+    "status": "in_progress",
+    "activeForm": "Testing and deploying"
+  }
+]
